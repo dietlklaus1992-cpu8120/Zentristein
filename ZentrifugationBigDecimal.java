@@ -603,7 +603,7 @@ public class ZentrifugationBigDecimal {
                 BigDecimal weight22 = calc5.multiply(this.KreBa2).divide(this.BaGe2.multiply(this.BaGe2), 40, RoundingMode.HALF_UP);
                 BigDecimal newRho22 = weight22.divide(this.Volumen2, mc);
                 BigDecimal newVol22 = this.GeKra2.divide(newRho22, mc);
-                BigDecimal neueMaxTemp2 = this.Temp2.multiply(BaGe.divide(t1speed22, mc), mc);
+                BigDecimal neueMaxTemp2 = this.Temp2.multiply(BaGe2.divide(t1speed22, mc), mc);
 
                 this.Dichte2 = newRho22;
                 this.Volumen2 = newVol22;
@@ -635,7 +635,7 @@ public class ZentrifugationBigDecimal {
                 BigDecimal t1weight22 = calc6.multiply(this.KreBa2).divide(this.BaGe2.multiply(this.BaGe2), 40, RoundingMode.HALF_UP);
                 BigDecimal newRho22 = t1weight22.divide(this.Volumen2, mc);
                 BigDecimal newVol22 = this.GeKra2.divide(newRho22, mc);
-                BigDecimal neueMaxTemp2 = this.Temp2.multiply(speed22.divide(BaGe, mc), mc);
+                BigDecimal neueMaxTemp2 = this.Temp2.multiply(speed22.divide(BaGe2, mc), mc);
 
                 this.Dichte2 = newRho22;
                 this.Volumen2 = newVol22;
